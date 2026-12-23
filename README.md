@@ -82,7 +82,7 @@ O resultado pratico e visivel nas metricas do projeto: com limiar 20, uma fotogr
 
 ## Instalação
 
-Requer Python 3.8 ou superior.
+Requer Python 3.10 ou superior.
 ```bash
 pip install -r requirements.txt
 ```
@@ -196,15 +196,8 @@ A compressão é maximizada quando os blocos da imagem são grandes e homogêneo
 
 ## Testes
 ```bash
-python tests/teste_issue1.py
-python tests/teste_issue2.py
-python tests/teste_issue3.py
-python tests/teste_issue4.py
-python tests/teste_issue5.py
-python tests/teste_issue6.py
-python tests/teste_issue7.py
-python tests/teste_issue8.py
-python tests/teste_issue9.py
+pip install pytest
+pytest
 ```
 
 ---

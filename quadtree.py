@@ -99,8 +99,8 @@ class QuadTree:
         # Checa se e homogenea o suficiente
         bloco_homogeneo = no.variancia <= self.limiar
 
-        # Checa se o bloco chegou no tamanho minimo
-        bloco_minimo = no.level >= self.max_nivel
+        # Checa se dividir criaria um filho menor que o tamanho minimo
+        bloco_minimo = min(no.largura, no.altura) // 2 < self.min_bloco
 
         # Checa se atingiu a profundidade maxima da arvore
         profundidade_maxima = no.level >= self.max_nivel
